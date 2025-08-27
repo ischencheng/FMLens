@@ -1,0 +1,412 @@
+{
+  "2022-09-30": [
+    {
+      "index": "1",
+      "stock_code": "002126",
+      "stock_name": "银轮股份",
+      "nav_ratio": "7.38%",
+      "holding_num": "80.17",
+      "holding_value": "988.50"
+    },
+    {
+      "index": "2",
+      "stock_code": "600325",
+      "stock_name": "华发股份",
+      "nav_ratio": "7.02%",
+      "holding_num": "95.46",
+      "holding_value": "940.28"
+    },
+    {
+      "index": "3",
+      "stock_code": "600153",
+      "stock_name": "建发股份",
+      "nav_ratio": "6.66%",
+      "holding_num": "64.41",
+      "holding_value": "892.08"
+    },
+    {
+      "index": "4",
+      "stock_code": "600933",
+      "stock_name": "爱柯迪",
+      "nav_ratio": "6.42%",
+      "holding_num": "47.34",
+      "holding_value": "860.64"
+    },
+    {
+      "index": "5",
+      "stock_code": "600383",
+      "stock_name": "金地集团",
+      "nav_ratio": "6.33%",
+      "holding_num": "73.84",
+      "holding_value": "848.42"
+    },
+    {
+      "index": "6",
+      "stock_code": "000933",
+      "stock_name": "神火股份",
+      "nav_ratio": "6.17%",
+      "holding_num": "49.20",
+      "holding_value": "826.07"
+    },
+    {
+      "index": "7",
+      "stock_code": "601898",
+      "stock_name": "中煤能源",
+      "nav_ratio": "5.86%",
+      "holding_num": "73.77",
+      "holding_value": "784.91"
+    },
+    {
+      "index": "8",
+      "stock_code": "603035",
+      "stock_name": "常熟汽饰",
+      "nav_ratio": "4.96%",
+      "holding_num": "37.83",
+      "holding_value": "665.05"
+    },
+    {
+      "index": "9",
+      "stock_code": "300258",
+      "stock_name": "精锻科技",
+      "nav_ratio": "4.62%",
+      "holding_num": "53.69",
+      "holding_value": "619.05"
+    },
+    {
+      "index": "10",
+      "stock_code": "601101",
+      "stock_name": "昊华能源",
+      "nav_ratio": "4.56%",
+      "holding_num": "80.73",
+      "holding_value": "610.35"
+    }
+  ],
+  "2022-06-30": [
+    {
+      "index": "1",
+      "stock_code": "600256",
+      "stock_name": "广汇能源",
+      "nav_ratio": "7.70%",
+      "holding_num": "114.14",
+      "holding_value": "1,203.04"
+    },
+    {
+      "index": "2",
+      "stock_code": "601101",
+      "stock_name": "昊华能源",
+      "nav_ratio": "7.03%",
+      "holding_num": "106.63",
+      "holding_value": "1,098.29"
+    },
+    {
+      "index": "3",
+      "stock_code": "002126",
+      "stock_name": "银轮股份",
+      "nav_ratio": "6.52%",
+      "holding_num": "89.04",
+      "holding_value": "1,019.51"
+    },
+    {
+      "index": "4",
+      "stock_code": "300233",
+      "stock_name": "金城医药",
+      "nav_ratio": "6.07%",
+      "holding_num": "33.23",
+      "holding_value": "948.05"
+    },
+    {
+      "index": "5",
+      "stock_code": "002101",
+      "stock_name": "广东鸿图",
+      "nav_ratio": "5.90%",
+      "holding_num": "40.47",
+      "holding_value": "922.72"
+    },
+    {
+      "index": "6",
+      "stock_code": "603816",
+      "stock_name": "顾家家居",
+      "nav_ratio": "5.15%",
+      "holding_num": "14.21",
+      "holding_value": "804.66"
+    },
+    {
+      "index": "7",
+      "stock_code": "002043",
+      "stock_name": "兔宝宝",
+      "nav_ratio": "5.07%",
+      "holding_num": "68.29",
+      "holding_value": "792.16"
+    },
+    {
+      "index": "8",
+      "stock_code": "000983",
+      "stock_name": "山西焦煤",
+      "nav_ratio": "4.82%",
+      "holding_num": "56.25",
+      "holding_value": "753.19"
+    },
+    {
+      "index": "9",
+      "stock_code": "300258",
+      "stock_name": "精锻科技",
+      "nav_ratio": "4.31%",
+      "holding_num": "61.00",
+      "holding_value": "673.44"
+    },
+    {
+      "index": "10",
+      "stock_code": "000937",
+      "stock_name": "冀中能源",
+      "nav_ratio": "4.19%",
+      "holding_num": "87.78",
+      "holding_value": "654.84"
+    }
+  ],
+  "2022-03-31": [
+    {
+      "index": "1",
+      "stock_code": "000983",
+      "stock_name": "山西焦煤",
+      "nav_ratio": "8.48%",
+      "holding_num": "94.78",
+      "holding_value": "1,177.17"
+    },
+    {
+      "index": "2",
+      "stock_code": "000937",
+      "stock_name": "冀中能源",
+      "nav_ratio": "6.55%",
+      "holding_num": "128.98",
+      "holding_value": "909.31"
+    },
+    {
+      "index": "3",
+      "stock_code": "600153",
+      "stock_name": "建发股份",
+      "nav_ratio": "5.84%",
+      "holding_num": "63.68",
+      "holding_value": "810.01"
+    },
+    {
+      "index": "4",
+      "stock_code": "300181",
+      "stock_name": "佐力药业",
+      "nav_ratio": "5.74%",
+      "holding_num": "73.18",
+      "holding_value": "796.93"
+    },
+    {
+      "index": "5",
+      "stock_code": "600256",
+      "stock_name": "广汇能源",
+      "nav_ratio": "5.56%",
+      "holding_num": "94.16",
+      "holding_value": "772.11"
+    },
+    {
+      "index": "6",
+      "stock_code": "000807",
+      "stock_name": "云铝股份",
+      "nav_ratio": "5.52%",
+      "holding_num": "56.02",
+      "holding_value": "766.35"
+    },
+    {
+      "index": "7",
+      "stock_code": "300893",
+      "stock_name": "松原股份",
+      "nav_ratio": "4.49%",
+      "holding_num": "25.45",
+      "holding_value": "623.53"
+    },
+    {
+      "index": "8",
+      "stock_code": "000498",
+      "stock_name": "山东路桥",
+      "nav_ratio": "4.36%",
+      "holding_num": "70.82",
+      "holding_value": "604.80"
+    },
+    {
+      "index": "9",
+      "stock_code": "300026",
+      "stock_name": "红日药业",
+      "nav_ratio": "4.25%",
+      "holding_num": "74.28",
+      "holding_value": "589.78"
+    },
+    {
+      "index": "10",
+      "stock_code": "600383",
+      "stock_name": "金地集团",
+      "nav_ratio": "4.18%",
+      "holding_num": "40.66",
+      "holding_value": "580.62"
+    }
+  ],
+  "2021-12-31": [
+    {
+      "index": "1",
+      "stock_code": "600383",
+      "stock_name": "金地集团",
+      "nav_ratio": "5.94%",
+      "holding_num": "74.84",
+      "holding_value": "970.67"
+    },
+    {
+      "index": "2",
+      "stock_code": "600188",
+      "stock_name": "兖矿能源",
+      "nav_ratio": "5.83%",
+      "holding_num": "40.49",
+      "holding_value": "952.73"
+    },
+    {
+      "index": "3",
+      "stock_code": "600422",
+      "stock_name": "昆药集团",
+      "nav_ratio": "5.13%",
+      "holding_num": "75.78",
+      "holding_value": "837.37"
+    },
+    {
+      "index": "4",
+      "stock_code": "603801",
+      "stock_name": "志邦家居",
+      "nav_ratio": "4.96%",
+      "holding_num": "26.60",
+      "holding_value": "809.29"
+    },
+    {
+      "index": "5",
+      "stock_code": "603319",
+      "stock_name": "湘油泵",
+      "nav_ratio": "4.87%",
+      "holding_num": "30.94",
+      "holding_value": "795.88"
+    },
+    {
+      "index": "6",
+      "stock_code": "605068",
+      "stock_name": "明新旭腾",
+      "nav_ratio": "4.73%",
+      "holding_num": "21.36",
+      "holding_value": "772.16"
+    },
+    {
+      "index": "7",
+      "stock_code": "002128",
+      "stock_name": "电投能源",
+      "nav_ratio": "4.31%",
+      "holding_num": "47.41",
+      "holding_value": "704.04"
+    },
+    {
+      "index": "8",
+      "stock_code": "000756",
+      "stock_name": "新华制药",
+      "nav_ratio": "3.76%",
+      "holding_num": "54.85",
+      "holding_value": "613.77"
+    },
+    {
+      "index": "9",
+      "stock_code": "000999",
+      "stock_name": "华润三九",
+      "nav_ratio": "3.70%",
+      "holding_num": "17.64",
+      "holding_value": "603.99"
+    },
+    {
+      "index": "10",
+      "stock_code": "600285",
+      "stock_name": "羚锐制药",
+      "nav_ratio": "3.50%",
+      "holding_num": "36.22",
+      "holding_value": "572.28"
+    }
+  ],
+  "2021-09-30": [
+    {
+      "index": "1",
+      "stock_code": "600256",
+      "stock_name": "广汇能源",
+      "nav_ratio": "9.55%",
+      "holding_num": "421.21",
+      "holding_value": "3,656.10"
+    },
+    {
+      "index": "2",
+      "stock_code": "601101",
+      "stock_name": "昊华能源",
+      "nav_ratio": "7.83%",
+      "holding_num": "273.84",
+      "holding_value": "2,998.55"
+    },
+    {
+      "index": "3",
+      "stock_code": "000937",
+      "stock_name": "冀中能源",
+      "nav_ratio": "6.99%",
+      "holding_num": "296.68",
+      "holding_value": "2,676.05"
+    },
+    {
+      "index": "4",
+      "stock_code": "600691",
+      "stock_name": "阳煤化工",
+      "nav_ratio": "6.96%",
+      "holding_num": "441.38",
+      "holding_value": "2,665.94"
+    },
+    {
+      "index": "5",
+      "stock_code": "000635",
+      "stock_name": "英力特",
+      "nav_ratio": "6.82%",
+      "holding_num": "176.85",
+      "holding_value": "2,612.07"
+    },
+    {
+      "index": "6",
+      "stock_code": "000968",
+      "stock_name": "蓝焰控股",
+      "nav_ratio": "6.61%",
+      "holding_num": "213.39",
+      "holding_value": "2,532.94"
+    },
+    {
+      "index": "7",
+      "stock_code": "600623",
+      "stock_name": "华谊集团",
+      "nav_ratio": "6.47%",
+      "holding_num": "211.13",
+      "holding_value": "2,478.67"
+    },
+    {
+      "index": "8",
+      "stock_code": "300483",
+      "stock_name": "首华燃气",
+      "nav_ratio": "5.93%",
+      "holding_num": "86.31",
+      "holding_value": "2,272.59"
+    },
+    {
+      "index": "9",
+      "stock_code": "600188",
+      "stock_name": "兖矿能源",
+      "nav_ratio": "5.87%",
+      "holding_num": "77.49",
+      "holding_value": "2,246.44"
+    },
+    {
+      "index": "10",
+      "stock_code": "002538",
+      "stock_name": "司尔特",
+      "nav_ratio": "5.81%",
+      "holding_num": "189.52",
+      "holding_value": "2,226.86"
+    }
+  ]
+}
